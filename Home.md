@@ -5,7 +5,7 @@ A hotel management software is defined as a system that simplifies a hotel's ope
 
 ## Features:
  ### 1.Book a room:
-    Based on customre's requirment,one can book a room.
+    Based on customer's requirment,one can book a room.
  ### 2.Cancel reservation: 
    Cancellation incase of emergency is accepted, but the amount is not refundable if cancelled after 2 
    days of booking.
